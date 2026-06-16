@@ -1,0 +1,6 @@
+{
+  "name": "Grafik Dyżurów Służby Liturgicznej",
+  "description": "System planowania dyżurów lektorów i szafarzy eucharystii na mszach niedzielnych z automatycznym przydzielaniem, zgłaszaniem nieobecności, zastępstwami i eksportem do Kalendarza Google. Dostępny w języku polskim, angielskim i hiszpańskim.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
